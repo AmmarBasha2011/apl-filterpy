@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة filterpy للغة APL
 
 مرشحات كالمان والتتبع. كلمات عربية للغة APL تلف حزمة Python الحقيقية `filterpy`.
